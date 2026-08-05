@@ -6,7 +6,8 @@ This Power BI project provides a comprehensive analysis of sales performance aga
 ## Data Model
 The project uses a Snowflake Schema connecting `FactSales`, `FactSalesTarget`, `DimProduct`, `DimCategory`, `DimCustomer`, `DimGeography`, `DimEmployee`, and `DimDate2`.
 
-![Data Model](screenshots/data_model.png)
+![Data Model](<img width="1127" height="746" alt="Снимок экрана 2026-08-06 010406" src="https://github.com/user-attachments/assets/1b237aa0-f154-451c-a183-d51c46aab008" />
+)
 
 ## Key Measures (DAX)
 - **Total Sales**: `Total Sales = SUM(FactSales[SalesAmount])`
